@@ -1,0 +1,14 @@
+{
+  "name": "mini-apty",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev:backend": "pnpm --filter backend dev",
+    "build:extension": "pnpm --filter extension build",
+    "test": "pnpm --filter backend test"
+  },
+  "workspaces": [
+    "backend",
+    "extension"
+  ]
+}
